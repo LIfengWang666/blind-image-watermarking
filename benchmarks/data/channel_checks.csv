@@ -1,0 +1,25 @@
+check,error,tolerance,passed
+Identity: clean/noise zero,0.0,0.0,True
+Identity: blur zero/crop full,0.0,0.0,True
+Noise clipping and gray-level scale,0.0,1e-13,True
+DCT noise gap variance per unit pixel variance,4.440892098500626e-16,1e-13,True
+Gaussian unit DC gain and symmetry,0.0,1e-14,True
+Reflect convolution preserves constant brightness,0.0,1e-14,True
+Gaussian impulse produces the outer-product kernel,0.0,1e-14,True
+Half-sample reflect maps minus one onto zero,6.661338147750939e-16,1e-14,True
+Direct convolution equals separable Gaussian blur at 0.25,2.220446049250313e-16,1e-14,True
+Direct convolution equals separable Gaussian blur at 0.75,4.440892098500626e-16,1e-14,True
+Direct convolution equals separable Gaussian blur at 1.5,6.661338147750939e-16,1e-14,True
+Direct convolution equals separable Gaussian blur at 6,1.5543122344752192e-15,1e-14,True
+Blur frequency gain on a two-axis sinusoid,1.2212453270876722e-15,1e-14,True
+JPEG pixels equal the pilot real encode/decode,0.0,0.0,True
+JPEG table order matches the actual zigzag DQT,0.0,0.0,True
+JPEG quality changes distinct target steps,0.0,0.0,True
+Crop gives exactly the specified pixel subarray,0.0,0.0,True
+Matched crop shapes with three distinct origins,0.0,0.0,True
+"Zero-lag hand example sums soft scores, not votes",0.0,1e-14,True
+Keyed inner product equals zero-lag cross-correlation,0.0,1e-14,True
+Exact zero with a received vote decodes to one,0.0,0.0,True
+Roundoff tie becomes one; negative score stays zero,0.0,0.0,True
+No-block input: fixed length and zero-vote flags,0.0,0.0,True
+pilot overlap trial count mismatch,0,0,True

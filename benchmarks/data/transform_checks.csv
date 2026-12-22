@@ -1,0 +1,22 @@
+check,error,tolerance,passed
+DCT Gram N=4,2.220446049250313e-16,1e-12,True
+DFT Gram N=4,1.1704836984704332e-16,1e-12,True
+DCT constant N=4,2.7755575615628914e-16,1e-12,True
+"DCT (1,2) sample axes N=4",1.1102230246251565e-16,1e-12,True
+Complex DFT round trip N=4,2.636779683484747e-16,1e-12,True
+DFT real AC Parseval N=4,2.220446049250313e-16,1e-11,True
+DCT Gram N=8,6.661338147750939e-16,1e-12,True
+DFT Gram N=8,6.951372692114539e-16,1e-12,True
+DCT constant N=8,8.881784197001252e-16,1e-12,True
+"DCT (1,2) sample axes N=8",2.6729702038865093e-16,1e-12,True
+Complex DFT round trip N=8,1.4752290795525883e-15,1e-12,True
+DFT real AC Parseval N=8,8.881784197001252e-16,1e-11,True
+DCT Gram N=16,2.2260839005472377e-15,1e-12,True
+DFT Gram N=16,2.1936453149770865e-15,1e-12,True
+DCT constant N=16,2.733924198139448e-15,1e-12,True
+"DCT (1,2) sample axes N=16",4.221644134831748e-16,1e-12,True
+Complex DFT round trip N=16,6.013258477344618e-15,1e-12,True
+DFT real AC Parseval N=16,3.019806626980426e-14,1e-11,True
+Offset block matches the corresponding input slice,0.0,0.0,True
+Odd-shape coverage and PNG-scale residual,0.0,0.0,True
+Odd-shape preserved margins,0.0,0.0,True

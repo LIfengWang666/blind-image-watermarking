@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1240" height="318" viewBox="0 0 1240 318" role="img" aria-labelledby="title desc">
+  <title id="title">Blind image watermarking with crop registration</title>
+  <desc id="desc">Hamming coding expands 256 payload bits to 448 coded bits. A keyed map repeats over 32 by 32 blocks, modifying a pair of midband coefficients in each 8 by 8 DCT. After JPEG compression and cropping, the receiver searches 100 candidate offsets and soft-decodes the message without the original image.</desc>
+  <defs>
+    <g id="payload">
+      <g fill="#1b3e5b">
+        <rect x="-53" y="-16" width="23" height="32" rx="4"/>
+        <rect x="-25" y="-16" width="23" height="32" rx="4"/>
+        <rect x="3" y="-16" width="23" height="32" rx="4"/>
+        <rect x="31" y="-16" width="23" height="32" rx="4"/>
+      </g>
+      <g font-size="20" font-weight="bold" text-anchor="middle" fill="white">
+        <text x="-41.5" y="7">1</text><text x="-13.5" y="7">0</text>
+        <text x="14.5" y="7">1</text><text x="42.5" y="7">1</text>
+      </g>
+    </g>
+    <path id="down" d="M0 -12V11 M-6 5L0 11L6 5" fill="none" stroke="#527488"
+          stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path id="next" d="M-23 0H22 M14 -8L22 0L14 8" fill="none" stroke="#668396"
+          stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="row">
+      <circle cx="0" r="2.65"/><circle cx="12" r="2.65"/>
+      <circle cx="24" r="2.65"/><circle cx="36" r="2.65"/>
+      <circle cx="48" r="2.65"/><circle cx="60" r="2.65"/>
+      <circle cx="72" r="2.65"/><circle cx="84" r="2.65"/>
+      <circle cx="96" r="2.65"/><circle cx="108" r="2.65"/>
+    </g>
+  </defs>
+
+  <rect width="1240" height="318" fill="#f7fafc"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <!-- The channel divides the two stages that share a layout key. -->
+    <g font-size="16" font-weight="bold" letter-spacing="2.1" fill="#116f69">
+      <text x="28" y="35">ENCODER</text>
+      <text x="526" y="35" fill="#526e81">CHANNEL</text>
+      <text x="770" y="35">BLIND RECEIVER</text>
+    </g>
+    <path d="M139 29H470 M635 29H714 M947 29H1212" stroke="#bfd1db" stroke-width="1.8"/>
+
+    <!-- Example word 1011 has parity 010 under the systematic Hamming matrix. -->
+    <g transform="translate(132 125)">
+      <use xlink:href="#payload" y="-38"/>
+      <use xlink:href="#down" y="1"/>
+      <g transform="translate(-36 40) scale(.85)">
+        <use xlink:href="#payload"/>
+        <g fill="#0b7c73">
+          <rect x="59" y="-16" width="23" height="32" rx="4"/>
+          <rect x="87" y="-16" width="23" height="32" rx="4"/>
+          <rect x="115" y="-16" width="23" height="32" rx="4"/>
+        </g>
+        <g font-size="20" font-weight="bold" text-anchor="middle" fill="white">
+          <text x="70.5" y="7">0</text><text x="98.5" y="7">1</text><text x="126.5" y="7">0</text>
+        </g>
+      </g>
+    </g>
+    <use xlink:href="#next" x="266" y="125"/>
+
+    <!-- Zero-based carriers (2,3) and (3,2) in one transform block. -->
+    <g transform="translate(320 69)">
+      <rect width="112" height="112" fill="#e4edf4" stroke="#55778d" stroke-width="2"/>
+      <path d="M14 0V112 M28 0V112 M42 0V112 M56 0V112 M70 0V112 M84 0V112 M98 0V112
+               M0 14H112 M0 28H112 M0 42H112 M0 56H112 M0 70H112 M0 84H112 M0 98H112"
+            stroke="#94afc2" stroke-width="1.35"/>
+      <rect x="42" y="28" width="14" height="14" fill="#087c73"/>
+      <rect x="28" y="42" width="14" height="14" fill="#1b3e5b"/>
+      <path d="M45 35H53 M49 31V39 M31 49H39" stroke="white" stroke-width="2"/>
+    </g>
+    <use xlink:href="#next" x="488" y="125"/>
+
+    <!-- The retained rectangle has a shifted top left corner. -->
+    <g transform="translate(546 70)">
+      <rect width="148" height="110" rx="3" fill="#e7eef4" stroke="#849eb0" stroke-width="2" stroke-dasharray="5 4"/>
+      <rect x="12" y="9" width="128" height="95" fill="#d7ebee"/>
+      <circle cx="108" cy="33" r="12" fill="#f7fafc"/>
+      <path d="M12 92L51 47L76 73L95 55L140 94V104H12Z" fill="#87bcb9"/>
+      <path d="M12 89L39 67L65 88L88 76L140 99V104H12Z" fill="#497f8c"/>
+      <path d="M12 98L55 85L88 95L120 87L140 95V104H12Z" fill="#244c67"/>
+      <path d="M12 9H140V104H12Z" stroke="#0a756c" stroke-width="1.3" fill="none"/>
+      <path d="M12 28V9H31 M121 9H140V28 M12 85V104H31 M121 104H140V85"
+            fill="none" stroke="#0a615c" stroke-width="4.5"/>
+    </g>
+    <use xlink:href="#next" x="753" y="125"/>
+
+    <!-- A 10 by 10 offset search, with an illustrative winning candidate. -->
+    <g transform="translate(810 71)">
+      <g fill="#91aabd">
+        <use xlink:href="#row"/><use xlink:href="#row" y="12"/>
+        <use xlink:href="#row" y="24"/><use xlink:href="#row" y="36"/>
+        <use xlink:href="#row" y="48"/><use xlink:href="#row" y="60"/>
+        <use xlink:href="#row" y="72"/><use xlink:href="#row" y="84"/>
+        <use xlink:href="#row" y="96"/><use xlink:href="#row" y="108"/>
+      </g>
+      <g stroke="#087c73" stroke-width="1.8" fill="none">
+        <path d="M72 -7V22 M72 50V115 M-7 36H58 M86 36H115"/>
+        <circle cx="72" cy="36" r="10" stroke-width="2.5"/>
+      </g>
+      <circle cx="72" cy="36" r="4.4" fill="#087c73"/>
+    </g>
+    <use xlink:href="#next" x="978" y="125"/>
+
+    <!-- Signed soft scores for the seven coded bits recover the four input bits. -->
+    <g transform="translate(1108 125)">
+      <g transform="translate(0 -37)">
+        <g fill="#0b7c73">
+          <rect x="-66" y="-22" width="12" height="22" rx="2"/>
+          <rect x="-26" y="-14" width="12" height="14" rx="2"/>
+          <rect x="-6" y="-24" width="12" height="24" rx="2"/>
+          <rect x="34" y="-18" width="12" height="18" rx="2"/>
+        </g>
+        <g fill="#3c6381">
+          <rect x="-46" width="12" height="13" rx="2"/>
+          <rect x="14" width="12" height="18" rx="2"/>
+          <rect x="54" width="12" height="11" rx="2"/>
+        </g>
+        <path d="M-75 0H75" fill="none" stroke="#618193" stroke-width="1.7"/>
+      </g>
+      <use xlink:href="#down" y="1"/>
+      <use xlink:href="#payload" y="39"/>
+    </g>
+
+    <g text-anchor="middle" font-size="23" font-weight="bold" fill="#173853">
+      <text x="132" y="226">Encode bits</text>
+      <text x="376" y="226">Embed in DCT</text>
+      <text x="620" y="226">Compress &amp; crop</text>
+      <text x="864" y="226">Find the origin</text>
+      <text x="1108" y="226">Soft decode</text>
+    </g>
+    <g text-anchor="middle" font-size="19" fill="#36546b">
+      <text x="132" y="257">Hamming (7, 4)</text>
+      <text x="132" y="284">256 → 448 bits</text>
+      <text x="376" y="257">8 × 8 blocks</text>
+      <text x="376" y="284">Keyed 32 × 32 tile</text>
+      <text x="620" y="257">JPEG quality 75</text>
+      <text x="620" y="284">Keep ~75% of area</text>
+      <text x="864" y="257">100 offsets</text>
+      <text x="864" y="284">0–9 px per axis</text>
+      <text x="1108" y="257">Combine votes</text>
+      <text x="1108" y="284">Recover 256 bits</text>
+    </g>
+  </g>
+</svg>

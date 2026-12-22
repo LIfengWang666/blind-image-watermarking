@@ -1,0 +1,13 @@
+check,observations,passed
+unique paired host designs,1848,True
+complete distinct trials,25872,True
+32-block layouts with exactly 24 repeat votes,192,True
+32-block layouts with 12 to 18 Hamming votes,552,True
+JPEG 75 offset carrier quantizers,336,True
+identical PNGs across matched receiver settings,192,True
+slot sums and paired PNG quality above 40 dB,96,True
+non-increasing JPEG 35 raw and net errors,96,True
+zero errors at three final blur levels,144,True
+pilot matching counter records,3240,True
+channel matching hash and counter records,624,True
+unequal-repeat hand example,4,True

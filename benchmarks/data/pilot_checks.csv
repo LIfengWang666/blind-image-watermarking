@@ -1,0 +1,42 @@
+check,error,tolerance,passed
+DCT Gram N=4,2.220446049250313e-16,1e-12,True
+DFT Gram N=4,1.1704836984704332e-16,1e-12,True
+DCT constant N=4,2.7755575615628914e-16,1e-12,True
+"DCT (1,2) sample axes N=4",1.1102230246251565e-16,1e-12,True
+Complex DFT round trip N=4,2.636779683484747e-16,1e-12,True
+DFT real AC Parseval N=4,2.220446049250313e-16,1e-11,True
+DCT Gram N=8,6.661338147750939e-16,1e-12,True
+DFT Gram N=8,6.951372692114539e-16,1e-12,True
+DCT constant N=8,8.881784197001252e-16,1e-12,True
+"DCT (1,2) sample axes N=8",2.6729702038865093e-16,1e-12,True
+Complex DFT round trip N=8,1.4752290795525883e-15,1e-12,True
+DFT real AC Parseval N=8,8.881784197001252e-16,1e-11,True
+DCT Gram N=16,2.2260839005472377e-15,1e-12,True
+DFT Gram N=16,2.1936453149770865e-15,1e-12,True
+DCT constant N=16,2.733924198139448e-15,1e-12,True
+"DCT (1,2) sample axes N=16",4.221644134831748e-16,1e-12,True
+Complex DFT round trip N=16,6.013258477344618e-15,1e-12,True
+DFT real AC Parseval N=16,3.019806626980426e-14,1e-11,True
+Offset block matches the corresponding input slice,0.0,0.0,True
+Odd-shape coverage and PNG-scale residual,0.0,0.0,True
+Odd-shape preserved margins,0.0,0.0,True
+Hamming GH^T modulo 2,0.0,0.0,True
+Hamming minimum distance,0,0.0,True
+Hamming exhaustive 128 zero/single-error cases,0,0.0,True
+Hamming tail padding removal,0.0,0.0,True
+"Hand pair test, gamma and output difference",1.3877787807814457e-17,1e-13,True
+"Hand pair test, all 64 coefficient values",2.6020852139652106e-18,1e-13,True
+Blocks at their target margin keep their modes,1.3877787807814457e-17,1e-13,True
+"Hand pair test, inverse energy",1.0842021724855044e-19,1e-13,True
+"Hand pair test, forward after inverse",1.7763568394002505e-15,1e-13,True
+"Matched-PSNR example, normalized MSE",8.673617379884035e-19,1e-13,True
+SSIM identity,0.0,1e-13,True
+SSIM separates equal-PSNR patterns,0.0,0.0,True
+PNG identity,0.0,0.0,True
+Top-left crop preserves mapped coordinates,0.0,0.0,True
+Missing code slots remain explicit zero-vote slots,0.0,0.0,True
+Hamming data-first reference word 1100011,0.0,0.0,True
+Hamming index-2 syndrome 011,0.0,0.0,True
+Real PNG blind recovery of both bit values,0.0,0.0,True
+Embedding preserves incomplete border strips,0.0,0.0,True
+Pair rounding bound in normalized coefficient units,4.683753385137379e-16,1e-12,True

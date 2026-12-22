@@ -1,0 +1,879 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="718" viewBox="0 0 1240 718" role="img" aria-labelledby="title desc">
+<title id="title">Bit error rate by crop origin</title>
+<desc id="desc">JPEG quality 75, then a crop retaining about 75% of the area. With key 1, the fixed grid produced 229,472 errors in 460,800 bits. Blind registration produced 0 errors on the same 1,800 crops. Rows are top offsets and columns are left offsets, both in pixels.</desc>
+<defs><linearGradient id="ber" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0%" stop-color="#e2f4ef"/>
+<stop offset="25%" stop-color="#9fd6c9"/>
+<stop offset="50%" stop-color="#459b97"/>
+<stop offset="75%" stop-color="#236173"/>
+<stop offset="100%" stop-color="#132e4a"/>
+</linearGradient></defs>
+<rect width="1240" height="718" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path stroke="#bfd1db" stroke-width="1.5" d="M32 67H1208 M32 665H1208"/>
+<text x="32" y="44" font-size="29" fill="#173853" text-anchor="start" font-weight="bold">Bit error rate by crop origin</text>
+<text x="1208" y="43" font-size="21" fill="#36546b" text-anchor="end" font-weight="normal">JPEG quality 75   ·   ~75% area retained   ·   Key 1</text>
+<text x="96" y="109" font-size="25" fill="#173853" text-anchor="start" font-weight="bold">Fixed grid</text>
+<text x="516" y="109" font-size="29" fill="#0b7069" text-anchor="end" font-weight="bold">49.80%</text>
+<text x="96" y="140" font-size="19" fill="#36546b" text-anchor="start" font-weight="normal">229,472 errors in 460,800 bits</text>
+<g transform="translate(40 376) rotate(-90)">
+<text x="0" y="0" font-size="20" fill="#173853" text-anchor="middle" font-weight="normal">Top offset (px)</text>
+</g>
+<text x="306" y="644" font-size="20" fill="#173853" text-anchor="middle" font-weight="normal">Left offset (px)</text>
+<text x="76" y="193" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">0</text>
+<text x="117" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">0</text>
+<text x="76" y="235" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">1</text>
+<text x="159" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">1</text>
+<text x="76" y="277" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">2</text>
+<text x="201" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">2</text>
+<text x="76" y="319" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">3</text>
+<text x="243" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">3</text>
+<text x="76" y="361" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">4</text>
+<text x="285" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">4</text>
+<text x="76" y="403" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">5</text>
+<text x="327" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">5</text>
+<text x="76" y="445" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">6</text>
+<text x="369" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">6</text>
+<text x="76" y="487" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">7</text>
+<text x="411" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">7</text>
+<text x="76" y="529" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">8</text>
+<text x="453" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">8</text>
+<text x="76" y="571" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">9</text>
+<text x="495" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">9</text>
+<g><title>Top 0, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="96" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="116" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 1: 295 / 4,608 bit errors (6.402%)</title>
+<rect x="138" y="166" width="40" height="40" fill="#d1ece5" rx="2"/>
+<text x="158" y="192" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">6</text>
+</g>
+<g><title>Top 0, left 2: 4,447 / 4,608 bit errors (96.506%)</title>
+<rect x="180" y="166" width="40" height="40" fill="#153550" rx="2"/>
+<text x="200" y="192" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">97</text>
+</g>
+<g><title>Top 0, left 3: 4,550 / 4,608 bit errors (98.741%)</title>
+<rect x="222" y="166" width="40" height="40" fill="#14314c" rx="2"/>
+<text x="242" y="192" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">99</text>
+</g>
+<g><title>Top 0, left 4: 3,315 / 4,608 bit errors (71.940%)</title>
+<rect x="264" y="166" width="40" height="40" fill="#276877" rx="2"/>
+<text x="284" y="192" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">72</text>
+</g>
+<g><title>Top 0, left 5: 1,776 / 4,608 bit errors (38.542%)</title>
+<rect x="306" y="166" width="40" height="40" fill="#6eb6ae" rx="2"/>
+<text x="326" y="192" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">39</text>
+</g>
+<g><title>Top 0, left 6: 1,603 / 4,608 bit errors (34.787%)</title>
+<rect x="348" y="166" width="40" height="40" fill="#7cbfb5" rx="2"/>
+<text x="368" y="192" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">35</text>
+</g>
+<g><title>Top 0, left 7: 2,209 / 4,608 bit errors (47.938%)</title>
+<rect x="390" y="166" width="40" height="40" fill="#4ca09b" rx="2"/>
+<text x="410" y="192" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">48</text>
+</g>
+<g><title>Top 0, left 8: 2,395 / 4,608 bit errors (51.975%)</title>
+<rect x="432" y="166" width="40" height="40" fill="#429694" rx="2"/>
+<text x="452" y="192" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 0, left 9: 2,347 / 4,608 bit errors (50.933%)</title>
+<rect x="474" y="166" width="40" height="40" fill="#449996" rx="2"/>
+<text x="494" y="192" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 1, left 0: 340 / 4,608 bit errors (7.378%)</title>
+<rect x="96" y="208" width="40" height="40" fill="#ceebe4" rx="2"/>
+<text x="116" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">7</text>
+</g>
+<g><title>Top 1, left 1: 301 / 4,608 bit errors (6.532%)</title>
+<rect x="138" y="208" width="40" height="40" fill="#d0ece5" rx="2"/>
+<text x="158" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">7</text>
+</g>
+<g><title>Top 1, left 2: 1,558 / 4,608 bit errors (33.811%)</title>
+<rect x="180" y="208" width="40" height="40" fill="#7fc1b7" rx="2"/>
+<text x="200" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">34</text>
+</g>
+<g><title>Top 1, left 3: 3,341 / 4,608 bit errors (72.504%)</title>
+<rect x="222" y="208" width="40" height="40" fill="#266777" rx="2"/>
+<text x="242" y="234" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">73</text>
+</g>
+<g><title>Top 1, left 4: 3,641 / 4,608 bit errors (79.015%)</title>
+<rect x="264" y="208" width="40" height="40" fill="#20596c" rx="2"/>
+<text x="284" y="234" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">79</text>
+</g>
+<g><title>Top 1, left 5: 2,807 / 4,608 bit errors (60.916%)</title>
+<rect x="306" y="208" width="40" height="40" fill="#368287" rx="2"/>
+<text x="326" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">61</text>
+</g>
+<g><title>Top 1, left 6: 2,015 / 4,608 bit errors (43.728%)</title>
+<rect x="348" y="208" width="40" height="40" fill="#5caaa4" rx="2"/>
+<text x="368" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">44</text>
+</g>
+<g><title>Top 1, left 7: 1,787 / 4,608 bit errors (38.780%)</title>
+<rect x="390" y="208" width="40" height="40" fill="#6db5ad" rx="2"/>
+<text x="410" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">39</text>
+</g>
+<g><title>Top 1, left 8: 2,417 / 4,608 bit errors (52.452%)</title>
+<rect x="432" y="208" width="40" height="40" fill="#429593" rx="2"/>
+<text x="452" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 1, left 9: 2,302 / 4,608 bit errors (49.957%)</title>
+<rect x="474" y="208" width="40" height="40" fill="#459b97" rx="2"/>
+<text x="494" y="234" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">50</text>
+</g>
+<g><title>Top 2, left 0: 4,485 / 4,608 bit errors (97.331%)</title>
+<rect x="96" y="250" width="40" height="40" fill="#15334e" rx="2"/>
+<text x="116" y="276" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">97</text>
+</g>
+<g><title>Top 2, left 1: 1,634 / 4,608 bit errors (35.460%)</title>
+<rect x="138" y="250" width="40" height="40" fill="#79bdb4" rx="2"/>
+<text x="158" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">35</text>
+</g>
+<g><title>Top 2, left 2: 186 / 4,608 bit errors (4.036%)</title>
+<rect x="180" y="250" width="40" height="40" fill="#d7efe9" rx="2"/>
+<text x="200" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">4</text>
+</g>
+<g><title>Top 2, left 3: 676 / 4,608 bit errors (14.670%)</title>
+<rect x="222" y="250" width="40" height="40" fill="#bbe2d9" rx="2"/>
+<text x="242" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">15</text>
+</g>
+<g><title>Top 2, left 4: 2,606 / 4,608 bit errors (56.554%)</title>
+<rect x="264" y="250" width="40" height="40" fill="#3c8c8e" rx="2"/>
+<text x="284" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">57</text>
+</g>
+<g><title>Top 2, left 5: 3,283 / 4,608 bit errors (71.246%)</title>
+<rect x="306" y="250" width="40" height="40" fill="#286a78" rx="2"/>
+<text x="326" y="276" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">71</text>
+</g>
+<g><title>Top 2, left 6: 2,570 / 4,608 bit errors (55.773%)</title>
+<rect x="348" y="250" width="40" height="40" fill="#3d8e8f" rx="2"/>
+<text x="368" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">56</text>
+</g>
+<g><title>Top 2, left 7: 2,079 / 4,608 bit errors (45.117%)</title>
+<rect x="390" y="250" width="40" height="40" fill="#57a7a1" rx="2"/>
+<text x="410" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">45</text>
+</g>
+<g><title>Top 2, left 8: 2,331 / 4,608 bit errors (50.586%)</title>
+<rect x="432" y="250" width="40" height="40" fill="#449a96" rx="2"/>
+<text x="452" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 2, left 9: 2,338 / 4,608 bit errors (50.738%)</title>
+<rect x="474" y="250" width="40" height="40" fill="#449996" rx="2"/>
+<text x="494" y="276" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 3, left 0: 4,552 / 4,608 bit errors (98.785%)</title>
+<rect x="96" y="292" width="40" height="40" fill="#14304c" rx="2"/>
+<text x="116" y="318" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">99</text>
+</g>
+<g><title>Top 3, left 1: 3,342 / 4,608 bit errors (72.526%)</title>
+<rect x="138" y="292" width="40" height="40" fill="#266777" rx="2"/>
+<text x="158" y="318" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">73</text>
+</g>
+<g><title>Top 3, left 2: 741 / 4,608 bit errors (16.081%)</title>
+<rect x="180" y="292" width="40" height="40" fill="#b7e1d7" rx="2"/>
+<text x="200" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">16</text>
+</g>
+<g><title>Top 3, left 3: 480 / 4,608 bit errors (10.417%)</title>
+<rect x="222" y="292" width="40" height="40" fill="#c6e8df" rx="2"/>
+<text x="242" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">10</text>
+</g>
+<g><title>Top 3, left 4: 1,898 / 4,608 bit errors (41.189%)</title>
+<rect x="264" y="292" width="40" height="40" fill="#65b0a9" rx="2"/>
+<text x="284" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">41</text>
+</g>
+<g><title>Top 3, left 5: 2,661 / 4,608 bit errors (57.747%)</title>
+<rect x="306" y="292" width="40" height="40" fill="#3a898c" rx="2"/>
+<text x="326" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">58</text>
+</g>
+<g><title>Top 3, left 6: 2,637 / 4,608 bit errors (57.227%)</title>
+<rect x="348" y="292" width="40" height="40" fill="#3b8a8d" rx="2"/>
+<text x="368" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">57</text>
+</g>
+<g><title>Top 3, left 7: 2,279 / 4,608 bit errors (49.457%)</title>
+<rect x="390" y="292" width="40" height="40" fill="#479c98" rx="2"/>
+<text x="410" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">49</text>
+</g>
+<g><title>Top 3, left 8: 2,329 / 4,608 bit errors (50.543%)</title>
+<rect x="432" y="292" width="40" height="40" fill="#449a96" rx="2"/>
+<text x="452" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 3, left 9: 2,472 / 4,608 bit errors (53.646%)</title>
+<rect x="474" y="292" width="40" height="40" fill="#409392" rx="2"/>
+<text x="494" y="318" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">54</text>
+</g>
+<g><title>Top 4, left 0: 3,051 / 4,608 bit errors (66.211%)</title>
+<rect x="96" y="334" width="40" height="40" fill="#2f7580" rx="2"/>
+<text x="116" y="360" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">66</text>
+</g>
+<g><title>Top 4, left 1: 3,566 / 4,608 bit errors (77.387%)</title>
+<rect x="138" y="334" width="40" height="40" fill="#215c6f" rx="2"/>
+<text x="158" y="360" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">77</text>
+</g>
+<g><title>Top 4, left 2: 2,786 / 4,608 bit errors (60.460%)</title>
+<rect x="180" y="334" width="40" height="40" fill="#378388" rx="2"/>
+<text x="200" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">60</text>
+</g>
+<g><title>Top 4, left 3: 1,983 / 4,608 bit errors (43.034%)</title>
+<rect x="222" y="334" width="40" height="40" fill="#5eaba5" rx="2"/>
+<text x="242" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">43</text>
+</g>
+<g><title>Top 4, left 4: 1,899 / 4,608 bit errors (41.211%)</title>
+<rect x="264" y="334" width="40" height="40" fill="#65b0a9" rx="2"/>
+<text x="284" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">41</text>
+</g>
+<g><title>Top 4, left 5: 2,203 / 4,608 bit errors (47.808%)</title>
+<rect x="306" y="334" width="40" height="40" fill="#4da09b" rx="2"/>
+<text x="326" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">48</text>
+</g>
+<g><title>Top 4, left 6: 2,372 / 4,608 bit errors (51.476%)</title>
+<rect x="348" y="334" width="40" height="40" fill="#439895" rx="2"/>
+<text x="368" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 4, left 7: 2,376 / 4,608 bit errors (51.562%)</title>
+<rect x="390" y="334" width="40" height="40" fill="#439795" rx="2"/>
+<text x="410" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 4, left 8: 2,251 / 4,608 bit errors (48.850%)</title>
+<rect x="432" y="334" width="40" height="40" fill="#499e99" rx="2"/>
+<text x="452" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">49</text>
+</g>
+<g><title>Top 4, left 9: 2,357 / 4,608 bit errors (51.150%)</title>
+<rect x="474" y="334" width="40" height="40" fill="#439895" rx="2"/>
+<text x="494" y="360" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 5, left 0: 1,705 / 4,608 bit errors (37.001%)</title>
+<rect x="96" y="376" width="40" height="40" fill="#74bab1" rx="2"/>
+<text x="116" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">37</text>
+</g>
+<g><title>Top 5, left 1: 2,773 / 4,608 bit errors (60.178%)</title>
+<rect x="138" y="376" width="40" height="40" fill="#378388" rx="2"/>
+<text x="158" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">60</text>
+</g>
+<g><title>Top 5, left 2: 3,324 / 4,608 bit errors (72.135%)</title>
+<rect x="180" y="376" width="40" height="40" fill="#276877" rx="2"/>
+<text x="200" y="402" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="normal">72</text>
+</g>
+<g><title>Top 5, left 3: 2,769 / 4,608 bit errors (60.091%)</title>
+<rect x="222" y="376" width="40" height="40" fill="#378488" rx="2"/>
+<text x="242" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">60</text>
+</g>
+<g><title>Top 5, left 4: 2,263 / 4,608 bit errors (49.110%)</title>
+<rect x="264" y="376" width="40" height="40" fill="#489d99" rx="2"/>
+<text x="284" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">49</text>
+</g>
+<g><title>Top 5, left 5: 2,202 / 4,608 bit errors (47.786%)</title>
+<rect x="306" y="376" width="40" height="40" fill="#4da09b" rx="2"/>
+<text x="326" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">48</text>
+</g>
+<g><title>Top 5, left 6: 2,287 / 4,608 bit errors (49.631%)</title>
+<rect x="348" y="376" width="40" height="40" fill="#469c98" rx="2"/>
+<text x="368" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">50</text>
+</g>
+<g><title>Top 5, left 7: 2,274 / 4,608 bit errors (49.349%)</title>
+<rect x="390" y="376" width="40" height="40" fill="#479d98" rx="2"/>
+<text x="410" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">49</text>
+</g>
+<g><title>Top 5, left 8: 2,108 / 4,608 bit errors (45.747%)</title>
+<rect x="432" y="376" width="40" height="40" fill="#54a5a0" rx="2"/>
+<text x="452" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">46</text>
+</g>
+<g><title>Top 5, left 9: 2,164 / 4,608 bit errors (46.962%)</title>
+<rect x="474" y="376" width="40" height="40" fill="#50a29d" rx="2"/>
+<text x="494" y="402" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 6, left 0: 1,873 / 4,608 bit errors (40.647%)</title>
+<rect x="96" y="418" width="40" height="40" fill="#67b1aa" rx="2"/>
+<text x="116" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">41</text>
+</g>
+<g><title>Top 6, left 1: 2,092 / 4,608 bit errors (45.399%)</title>
+<rect x="138" y="418" width="40" height="40" fill="#56a6a0" rx="2"/>
+<text x="158" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">45</text>
+</g>
+<g><title>Top 6, left 2: 2,399 / 4,608 bit errors (52.062%)</title>
+<rect x="180" y="418" width="40" height="40" fill="#429694" rx="2"/>
+<text x="200" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 6, left 3: 2,509 / 4,608 bit errors (54.449%)</title>
+<rect x="222" y="418" width="40" height="40" fill="#3f9191" rx="2"/>
+<text x="242" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">54</text>
+</g>
+<g><title>Top 6, left 4: 2,296 / 4,608 bit errors (49.826%)</title>
+<rect x="264" y="418" width="40" height="40" fill="#469b97" rx="2"/>
+<text x="284" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">50</text>
+</g>
+<g><title>Top 6, left 5: 2,390 / 4,608 bit errors (51.866%)</title>
+<rect x="306" y="418" width="40" height="40" fill="#429794" rx="2"/>
+<text x="326" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 6, left 6: 2,386 / 4,608 bit errors (51.780%)</title>
+<rect x="348" y="418" width="40" height="40" fill="#439794" rx="2"/>
+<text x="368" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 6, left 7: 2,359 / 4,608 bit errors (51.194%)</title>
+<rect x="390" y="418" width="40" height="40" fill="#439895" rx="2"/>
+<text x="410" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 6, left 8: 2,121 / 4,608 bit errors (46.029%)</title>
+<rect x="432" y="418" width="40" height="40" fill="#53a49f" rx="2"/>
+<text x="452" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">46</text>
+</g>
+<g><title>Top 6, left 9: 2,150 / 4,608 bit errors (46.658%)</title>
+<rect x="474" y="418" width="40" height="40" fill="#51a39e" rx="2"/>
+<text x="494" y="444" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 7, left 0: 2,318 / 4,608 bit errors (50.304%)</title>
+<rect x="96" y="460" width="40" height="40" fill="#459a97" rx="2"/>
+<text x="116" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">50</text>
+</g>
+<g><title>Top 7, left 1: 1,916 / 4,608 bit errors (41.580%)</title>
+<rect x="138" y="460" width="40" height="40" fill="#63afa8" rx="2"/>
+<text x="158" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">42</text>
+</g>
+<g><title>Top 7, left 2: 2,062 / 4,608 bit errors (44.748%)</title>
+<rect x="180" y="460" width="40" height="40" fill="#58a7a2" rx="2"/>
+<text x="200" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">45</text>
+</g>
+<g><title>Top 7, left 3: 2,158 / 4,608 bit errors (46.832%)</title>
+<rect x="222" y="460" width="40" height="40" fill="#50a29d" rx="2"/>
+<text x="242" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 7, left 4: 2,344 / 4,608 bit errors (50.868%)</title>
+<rect x="264" y="460" width="40" height="40" fill="#449996" rx="2"/>
+<text x="284" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 7, left 5: 2,339 / 4,608 bit errors (50.760%)</title>
+<rect x="306" y="460" width="40" height="40" fill="#449996" rx="2"/>
+<text x="326" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 7, left 6: 2,399 / 4,608 bit errors (52.062%)</title>
+<rect x="348" y="460" width="40" height="40" fill="#429694" rx="2"/>
+<text x="368" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 7, left 7: 2,460 / 4,608 bit errors (53.385%)</title>
+<rect x="390" y="460" width="40" height="40" fill="#409392" rx="2"/>
+<text x="410" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">53</text>
+</g>
+<g><title>Top 7, left 8: 2,477 / 4,608 bit errors (53.754%)</title>
+<rect x="432" y="460" width="40" height="40" fill="#409292" rx="2"/>
+<text x="452" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">54</text>
+</g>
+<g><title>Top 7, left 9: 2,225 / 4,608 bit errors (48.286%)</title>
+<rect x="474" y="460" width="40" height="40" fill="#4b9f9a" rx="2"/>
+<text x="494" y="486" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">48</text>
+</g>
+<g><title>Top 8, left 0: 2,240 / 4,608 bit errors (48.611%)</title>
+<rect x="96" y="502" width="40" height="40" fill="#4a9e9a" rx="2"/>
+<text x="116" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">49</text>
+</g>
+<g><title>Top 8, left 1: 2,330 / 4,608 bit errors (50.564%)</title>
+<rect x="138" y="502" width="40" height="40" fill="#449a96" rx="2"/>
+<text x="158" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 8, left 2: 2,427 / 4,608 bit errors (52.669%)</title>
+<rect x="180" y="502" width="40" height="40" fill="#419593" rx="2"/>
+<text x="200" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">53</text>
+</g>
+<g><title>Top 8, left 3: 2,385 / 4,608 bit errors (51.758%)</title>
+<rect x="222" y="502" width="40" height="40" fill="#439794" rx="2"/>
+<text x="242" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">52</text>
+</g>
+<g><title>Top 8, left 4: 2,215 / 4,608 bit errors (48.069%)</title>
+<rect x="264" y="502" width="40" height="40" fill="#4ca09b" rx="2"/>
+<text x="284" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">48</text>
+</g>
+<g><title>Top 8, left 5: 2,154 / 4,608 bit errors (46.745%)</title>
+<rect x="306" y="502" width="40" height="40" fill="#51a39e" rx="2"/>
+<text x="326" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 8, left 6: 2,175 / 4,608 bit errors (47.201%)</title>
+<rect x="348" y="502" width="40" height="40" fill="#4fa29d" rx="2"/>
+<text x="368" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 8, left 7: 2,480 / 4,608 bit errors (53.819%)</title>
+<rect x="390" y="502" width="40" height="40" fill="#409292" rx="2"/>
+<text x="410" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">54</text>
+</g>
+<g><title>Top 8, left 8: 2,449 / 4,608 bit errors (53.147%)</title>
+<rect x="432" y="502" width="40" height="40" fill="#419492" rx="2"/>
+<text x="452" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">53</text>
+</g>
+<g><title>Top 8, left 9: 2,428 / 4,608 bit errors (52.691%)</title>
+<rect x="474" y="502" width="40" height="40" fill="#419593" rx="2"/>
+<text x="494" y="528" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">53</text>
+</g>
+<g><title>Top 9, left 0: 2,349 / 4,608 bit errors (50.977%)</title>
+<rect x="96" y="544" width="40" height="40" fill="#449996" rx="2"/>
+<text x="116" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 9, left 1: 2,255 / 4,608 bit errors (48.937%)</title>
+<rect x="138" y="544" width="40" height="40" fill="#499e99" rx="2"/>
+<text x="158" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">49</text>
+</g>
+<g><title>Top 9, left 2: 2,320 / 4,608 bit errors (50.347%)</title>
+<rect x="180" y="544" width="40" height="40" fill="#459a96" rx="2"/>
+<text x="200" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">50</text>
+</g>
+<g><title>Top 9, left 3: 2,437 / 4,608 bit errors (52.886%)</title>
+<rect x="222" y="544" width="40" height="40" fill="#419493" rx="2"/>
+<text x="242" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">53</text>
+</g>
+<g><title>Top 9, left 4: 2,351 / 4,608 bit errors (51.020%)</title>
+<rect x="264" y="544" width="40" height="40" fill="#449996" rx="2"/>
+<text x="284" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">51</text>
+</g>
+<g><title>Top 9, left 5: 2,177 / 4,608 bit errors (47.244%)</title>
+<rect x="306" y="544" width="40" height="40" fill="#4fa29d" rx="2"/>
+<text x="326" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 9, left 6: 2,136 / 4,608 bit errors (46.354%)</title>
+<rect x="348" y="544" width="40" height="40" fill="#52a49e" rx="2"/>
+<text x="368" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">46</text>
+</g>
+<g><title>Top 9, left 7: 2,176 / 4,608 bit errors (47.222%)</title>
+<rect x="390" y="544" width="40" height="40" fill="#4fa29d" rx="2"/>
+<text x="410" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">47</text>
+</g>
+<g><title>Top 9, left 8: 2,484 / 4,608 bit errors (53.906%)</title>
+<rect x="432" y="544" width="40" height="40" fill="#409291" rx="2"/>
+<text x="452" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">54</text>
+</g>
+<g><title>Top 9, left 9: 2,493 / 4,608 bit errors (54.102%)</title>
+<rect x="474" y="544" width="40" height="40" fill="#3f9191" rx="2"/>
+<text x="494" y="570" font-size="18" fill="#000000" text-anchor="middle" font-weight="normal">54</text>
+</g>
+<text x="674" y="109" font-size="25" fill="#173853" text-anchor="start" font-weight="bold">Blind registration</text>
+<text x="1094" y="109" font-size="29" fill="#0b7069" text-anchor="end" font-weight="bold">0.00%</text>
+<text x="674" y="140" font-size="19" fill="#36546b" text-anchor="start" font-weight="normal">0 errors in 460,800 bits</text>
+<g transform="translate(618 376) rotate(-90)">
+<text x="0" y="0" font-size="20" fill="#173853" text-anchor="middle" font-weight="normal">Top offset (px)</text>
+</g>
+<text x="884" y="644" font-size="20" fill="#173853" text-anchor="middle" font-weight="normal">Left offset (px)</text>
+<text x="654" y="193" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">0</text>
+<text x="695" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">0</text>
+<text x="654" y="235" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">1</text>
+<text x="737" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">1</text>
+<text x="654" y="277" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">2</text>
+<text x="779" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">2</text>
+<text x="654" y="319" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">3</text>
+<text x="821" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">3</text>
+<text x="654" y="361" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">4</text>
+<text x="863" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">4</text>
+<text x="654" y="403" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">5</text>
+<text x="905" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">5</text>
+<text x="654" y="445" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">6</text>
+<text x="947" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">6</text>
+<text x="654" y="487" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">7</text>
+<text x="989" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">7</text>
+<text x="654" y="529" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">8</text>
+<text x="1031" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">8</text>
+<text x="654" y="571" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">9</text>
+<text x="1073" y="612" font-size="19" fill="#36546b" text-anchor="middle" font-weight="normal">9</text>
+<g><title>Top 0, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 0, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="166" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="192" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 1, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="208" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="234" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 2, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="250" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="276" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 3, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="292" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="318" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 4, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="334" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="360" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 5, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="376" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="402" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 6, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="418" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="444" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 7, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="460" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="486" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 8, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="502" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="528" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 0: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="674" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="694" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 1: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="716" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="736" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 2: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="758" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="778" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 3: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="800" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="820" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 4: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="842" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="862" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 5: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="884" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="904" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 6: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="926" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="946" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 7: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="968" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="988" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 8: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1010" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1030" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<g><title>Top 9, left 9: 0 / 4,608 bit errors (0.000%)</title>
+<rect x="1052" y="544" width="40" height="40" fill="#e2f4ef" rx="2"/>
+<text x="1072" y="570" font-size="18" fill="#47736e" text-anchor="middle" font-weight="normal">0</text>
+</g>
+<text x="1155" y="138" font-size="18" fill="#173853" text-anchor="middle" font-weight="bold">BER</text>
+<rect x="1143" y="166" width="24" height="418" fill="url(#ber)"/>
+<text x="1177" y="590" font-size="18" fill="#36546b" text-anchor="start" font-weight="normal">0%</text>
+<text x="1177" y="486" font-size="18" fill="#36546b" text-anchor="start" font-weight="normal">25%</text>
+<text x="1177" y="381" font-size="18" fill="#36546b" text-anchor="start" font-weight="normal">50%</text>
+<text x="1177" y="276" font-size="18" fill="#36546b" text-anchor="start" font-weight="normal">75%</text>
+<text x="1177" y="172" font-size="18" fill="#36546b" text-anchor="start" font-weight="normal">100%</text>
+<text x="32" y="698" font-size="19" fill="#36546b" text-anchor="start" font-weight="normal">n = 1,800 crops   ·   18 images per origin   ·   256 bits per image</text>
+<text x="1208" y="698" font-size="19" fill="#36546b" text-anchor="end" font-weight="normal">Cells show BER rounded to the nearest percent.</text>
+</g></svg>

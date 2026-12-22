@@ -1,0 +1,2 @@
+hosts,image_key_pairs,blocks,double_zero_blocks,double_zero_share,pooled_weight_share,mean_image_weight_share,median_host_share,routed,minimum_active_modes,lowest_match,min_mean_abs_host
+18,36,221184,180185,0.8146384910300926,0.9244927781046303,0.9179977194122215,0.8614501953125,36,11514,0.8470042249512927,kodim23
